@@ -100,7 +100,7 @@ Layout observations from screenshots:
 
 ## Prioritised changes (max 12)
 
-1. Add a quantified "Impact" line set (needs Christian's real numbers; do not guess). In About `<dl>` add a row:
+1. Add a quantified "Impact" line set (needs real, verified numbers; do not guess). In About `<dl>` add a row:
    `Impact` / `[N] users across [N] labs on MDPosit; [N] sequences in the VSE repository; led [N] engineers.`
    Until real numbers exist, use only verifiable scope: `Led the engineering team for concurrent platform projects; sole architect of the MDPosit AWS deployment.` (CV supports "architected".) Remove "that scientists use every day".
 
@@ -126,7 +126,7 @@ Layout observations from screenshots:
 
 10. Replace the generic closing line. `Let's build something.` becomes `Hiring, investing or collaborating on scientific software? Email me.` Move the CV link up as a button-styled link next to the email.
 
-11. Add availability and location line to Contact or About: `Based in Barcelona. Open to [roles / collaborations] [remote / hybrid / relocation].` (Christian to fill; recruiters bounce without it.)
+11. Add availability and location line to Contact or About: `Based in Barcelona. Open to [roles / collaborations] [remote / hybrid / relocation].` (fill in the real values; recruiters bounce without it.)
 
 12. Show the Visitor role and update date. Add to Compute chapter a one-line step: `Jan 2026-now, External Visitor, Barcelona Supercomputing Center: continued affiliation with BSC projects.` and render `Updated {profile.updated}` small in the footer (field exists, shown nowhere as far as App/Index code reveals).
 
