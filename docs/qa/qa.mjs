@@ -183,7 +183,7 @@ for (const vp of VIEWPORTS) {
   const text = norm(results.bodyText);
   const p = norm(pdf);
   const probes = ['Feb 2026-Present', 'Jan 2026-Oct 2026', '2023-Dec 2025', '2025-Dec 2025', '2023-2024', '2022-2023', '2021-2023', '2017-2021',
-    'christian.99dominguez@gmail.com', 'github.com/chdominguez', 'github.com/temple-compute'];
+    'info@templecompute.com', 'github.com/chdominguez', 'github.com/temple-compute'];
   results.content.probes = probes.map((s) => ({ s, inPdf: p.includes(s), inPage: text.includes(s) }));
   // DOIs live in hrefs, not visible text; the site domain is not rendered at all
   for (const d of ['10.1101/2025.09.26.678751', '10.1039/d2cp04051d'])

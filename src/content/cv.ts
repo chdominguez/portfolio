@@ -3,7 +3,7 @@ export const profile = {
   tagline: 'From molecules to the compute they run on.',
   role: 'CEO / CTO at Temple Compute',
   location: 'Barcelona',
-  email: 'christian.99dominguez@gmail.com',
+  email: 'info@templecompute.com',
   site: 'christiandominguez.info',
   github: 'https://github.com/chdominguez',
   templeGithub: 'https://github.com/temple-compute',
